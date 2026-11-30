@@ -1,0 +1,55 @@
+<section id="formulario">
+    <div class="titulo-seccion">
+        <h2>Inscripción al torneo</h2>
+        <p>Rellena el formulario para participar en nuestro torneo de tenis.</p>
+    </div>
+
+    <div class="contenedor-formulario">
+        <article class="torneo-info-card">
+            <img src="/img/torneos/torneo-tenis.jpg" alt="Torneo de tenis" class="imagen-torneo">
+            <div class="contenido-torneo">
+                <h3>Open Tennis Championship</h3>
+                <p>Apúntate al torneo de tenis y compite contra otros jugadores.</p>
+                <p>Deporte: Tenis</p>
+                <p>Modalidad: Individual masculino</p>
+                <p>Superficie: Tierra batida</p>
+                <p>Precio de inscripción: Gratis</p>
+                <p>Plazas: 64</p>
+                <p>Rellena el formulario con tus datos para participar en el torneo</p>
+            </div>
+        </article>
+
+        <article class="formulario-card">
+            <h3>Formulario de inscripción</h3>
+            <form action="#" method="POST">
+
+                <div class="campo-formulario">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Introduce tu nombre" required>
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="apellidos">Apellidos:</label>
+                    <input type="text" id="apellidos" name="apellidos" placeholder="Introduce tus apellidos" required>
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="fechaNacimiento">Fecha de nacimiento:</label>
+                    <input  type="date" id="fechaNacimiento" name="fechaNacimiento" required>
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="telefono">Teléfono:</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="Introduce tu teléfono" required >
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="correo">Correo electrónico:</label>
+                    <input type="email" id="correo" name="correo" placeholder="Introduce tu correo electrónico" required >
+                </div>
+
+                <button type="submit" class="boton-inscripcion">Apuntarme ak torneo</button>
+            </form>
+        </article>
+    </div>
+</section>
