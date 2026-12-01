@@ -1,33 +1,39 @@
----
-import australia from '../assets/img/torneos/open_australia.jpg';
-import paris from '../assets/img/torneos/roland_garros.jpg';
-import wimbledon from '../assets/img/torneos/wimbledon.jpg';
-import usOpen from '../assets/img/torneos/us_open.jpg';
-import indianWells from '../assets/img/torneos/indian_wells.jpg';
-import miami from '../assets/img/torneos/miami.jpg';
-import montecarlo from '../assets/img/torneos/montecarlo.jpg';
-import madrid from '../assets/img/torneos/mutua_madrid_open.jpg';
-import roma from '../assets/img/torneos/master_roma.jpg';
-import canada from '../assets/img/torneos/open_canada.jpg';
-import cincinnati from '../assets/img/torneos/cincinnati.jpg';
-import shanghai from '../assets/img/torneos/shanghai.jpg';
-import parisMasters from '../assets/img/torneos/master_paris.jpg';
-import copaDavis from '../assets/img/torneos/copa_davis.jpg';
-import atpFinals from '../assets/img/torneos/atp_final.jpg';
----
-
 <section id="torneos">
     <div class="titulo-seccion">
         <h1>Principales torneos</h1>
         <p>Los torneos más importantes del tenis profesional masculino.</p>
     </div>
 
-    <h2 class="titulo-categoria">Grand Slam</h2>
-    <div class="grid-torneos">
+    <form class="filtro-torneos">
+        <label for="tipo-torneo">Mostrar torneos:</label>
+        <select id="tipo-torneo" name="tipo">
+            <option value="" disabled selected>Selecciona un tipo de torneo</option>
+            <option value="grand-slam">Grand Slam</option>
+            <option value="masters-1000">Masters 1000</option>
+            <option value="otros">Otros torneos</option>
+            <option value="todos">Todos los torneos</option>
+        </select>
+    </form>
+    <p id="mensaje-filtro" class="mensaje-filtro" aria-live="polite">
+        Selecciona un tipo de torneo
+    </p>
+
+    <div class="grupo-torneos" data-tipo-torneo="grand-slam">
+        <article class="descripcion-categoria-torneo">
+            <img
+                src="/img/torneos/grand_slam.jpg"
+                alt="Trofeos y pelota de tenis representando los torneos Grand Slam"
+            >
+            <div class="descripcion-categoria-contenido">
+                <span class="etiqueta-categoria-torneo">Los cuatro grandes</span>
+                <h2>Grand Slam</h2>
+                <p> Se juega al mejor de cinco sets: gana el partido el jugador que gana tres sets. Cada Grand Slam dura dos semanas.</p>
+            </div>
+        </article>
+        <div class="grid-torneos">
         <article class="torneo-card">
             <div class="imagen-torneo">
-                <img src={australia.src} alt="Australian Open">
-                <span class="categoria">Grand Slam</span>
+                <img src="/img/torneos/open_australia.jpg" alt="Australian Open">
             </div>
             <div class="contenido-torneo">
                 <h2>Australian Open</h2>
@@ -41,8 +47,7 @@ import atpFinals from '../assets/img/torneos/atp_final.jpg';
 
         <article class="torneo-card">
             <div class="imagen-torneo">
-                <img src={paris.src} alt="Roland Garros">
-                <span class="categoria">Grand Slam</span>
+                <img src="/img/torneos/roland_garros.jpg" alt="Roland Garros">
             </div>
             <div class="contenido-torneo">
                 <h2>Roland Garros</h2>
@@ -56,8 +61,7 @@ import atpFinals from '../assets/img/torneos/atp_final.jpg';
 
         <article class="torneo-card">
             <div class="imagen-torneo">
-                <img src={wimbledon.src} alt="Wimbledon">
-                <span class="categoria">Grand Slam</span>
+                <img src="/img/torneos/wimbledon.jpg" alt="Wimbledon">
             </div>
             <div class="contenido-torneo">
                 <h2>Wimbledon</h2>
@@ -71,8 +75,7 @@ import atpFinals from '../assets/img/torneos/atp_final.jpg';
 
         <article class="torneo-card">
             <div class="imagen-torneo">
-                <img src={usOpen.src} alt="US Open">
-                <span class="categoria">Grand Slam</span>
+                <img src="/img/torneos/us_open.jpg" alt="US Open">
             </div>
             <div class="contenido-torneo">
                 <h2>US Open</h2>
@@ -83,13 +86,22 @@ import atpFinals from '../assets/img/torneos/atp_final.jpg';
                 <div class="ganador"><span>Último ganador</span>Alexander Zverev</div>
             </div>
         </article>
+        </div>
     </div>
 
-    <h2 class="titulo-categoria">Masters 1000</h2>
-    <div class="grid-torneos">
+    <div class="grupo-torneos" data-tipo-torneo="masters-1000">
+        <article class="descripcion-categoria-torneo">
+            <img src="/img/torneos/master_1000.jpg" alt="Masters 1000">
+            <div class="descripcion-categoria-contenido">
+                <span class="etiqueta-categoria-torneo">Circuito ATP</span>
+                <h2>Masters 1000</h2>
+                <p>Se juega al mejor de tres sets: gana el partido el jugador que consigue primero dos sets. Cada Master 1000 dura entre 7 y 10 días.</p>
+            </div>
+        </article>
+        <div class="grid-torneos">
         <article class="torneo-card">
             <div class="imagen-torneo">
-                <img src={indianWells.src} alt="Indian Wells">
+                <img src="/img/torneos/indian_wells.jpg" alt="Indian Wells">
                 <span class="categoria">Master 1000</span>
             </div>
             <div class="contenido-torneo">
@@ -104,7 +116,7 @@ import atpFinals from '../assets/img/torneos/atp_final.jpg';
 
         <article class="torneo-card">
             <div class="imagen-torneo">
-                <img src={miami.src} alt="Miami Open">
+                <img src="/img/torneos/miami.jpg" alt="Miami Open">
                 <span class="categoria">Master 1000</span>
             </div>
             <div class="contenido-torneo">
@@ -119,7 +131,7 @@ import atpFinals from '../assets/img/torneos/atp_final.jpg';
 
         <article class="torneo-card">
             <div class="imagen-torneo">
-                <img src={montecarlo.src} alt="Monte-Carlo Masters">
+                <img src="/img/torneos/montecarlo.jpg" alt="Monte-Carlo Masters">
                 <span class="categoria">Master 1000</span>
             </div>
             <div class="contenido-torneo">
@@ -134,7 +146,7 @@ import atpFinals from '../assets/img/torneos/atp_final.jpg';
 
         <article class="torneo-card">
             <div class="imagen-torneo">
-                <img src={madrid.src} alt="Mutua Madrid Open">
+                <img src="/img/torneos/mutua_madrid_open.jpg" alt="Mutua Madrid Open">
                 <span class="categoria">Master 1000</span>
             </div>
             <div class="contenido-torneo">
@@ -149,7 +161,7 @@ import atpFinals from '../assets/img/torneos/atp_final.jpg';
 
         <article class="torneo-card">
             <div class="imagen-torneo">
-                <img src={roma.src} alt="Masters Roma">
+                <img src="/img/torneos/master_roma.jpg" alt="Masters Roma">
                 <span class="categoria">Master 1000</span>
             </div>
             <div class="contenido-torneo">
@@ -164,7 +176,7 @@ import atpFinals from '../assets/img/torneos/atp_final.jpg';
 
         <article class="torneo-card">
             <div class="imagen-torneo">
-                <img src={canada.src} alt="Canadian Open">
+                <img src="/img/torneos/open_canada.jpg" alt="Canadian Open">
                 <span class="categoria">Master 1000</span>
             </div>
             <div class="contenido-torneo">
@@ -179,7 +191,7 @@ import atpFinals from '../assets/img/torneos/atp_final.jpg';
 
         <article class="torneo-card">
             <div class="imagen-torneo">
-                <img src={cincinnati.src} alt="Cincinnati Open">
+                <img src="/img/torneos/cincinnati.jpg" alt="Cincinnati Open">
                 <span class="categoria">Master 1000</span>
             </div>
             <div class="contenido-torneo">
@@ -194,7 +206,7 @@ import atpFinals from '../assets/img/torneos/atp_final.jpg';
 
         <article class="torneo-card">
             <div class="imagen-torneo">
-                <img src={shanghai.src} alt="Shanghai Masters">
+                <img src="/img/torneos/shanghai.jpg" alt="Shanghai Masters">
                 <span class="categoria">Master 1000</span>
             </div>
             <div class="contenido-torneo">
@@ -209,7 +221,7 @@ import atpFinals from '../assets/img/torneos/atp_final.jpg';
 
         <article class="torneo-card">
             <div class="imagen-torneo">
-                <img src={parisMasters.src} alt="Paris Masters">
+                <img src="/img/torneos/master_paris.jpg" alt="Paris Masters">
                 <span class="categoria">Master 1000</span>
             </div>
             <div class="contenido-torneo">
@@ -222,19 +234,30 @@ import atpFinals from '../assets/img/torneos/atp_final.jpg';
             </div>
         </article>
 
+        </div>
     </div>
 
-    <h2 class="titulo-categoria">Otras competiciones</h2>
-    <div class="grid-torneos">
+    <div class="grupo-torneos" data-tipo-torneo="otros">
+        <article class="descripcion-categoria-torneo">
+            <img src="/img/torneos/otros_torneos.jpg" alt="Otros toeneos">
+            <div class="descripcion-categoria-contenido">
+                <span class="etiqueta-categoria-torneo">Competiciones anuales</span>
+                <h2>Otras competiciones</h2>
+                <p>Se celebran una vez al año, se juegan al mejor de tres sets y su duración depende de la competición y de sus fases.</p>
+                <p>Copa Davis: fase de clasificación de 3 días, fase de grupos de 5 días y final a 8 de 7 días.</p>
+                <p>Nitto ATP Finals: duran 7 días.</p>
+            </div>
+        </article>
+        <div class="grid-torneos">
         <article class="torneo-card">
             <div class="imagen-torneo">
-                <img src={copaDavis.src} alt="Copa Davis">
+                <img src="/img/torneos/copa_davis.jpg" alt="Copa Davis">
                 <span class="categoria">Competición por países</span>
             </div>
             <div class="contenido-torneo">
                 <h2>Copa Davis</h2>
                 <div class="dato"><span>País</span>Variable (se juega en el país del ganador de la edición anterior)</div>
-                <div class="dato"><span>Ciudad</span>Variable (la ciudad la decicide el país anfitrión)</div>
+                <div class="dato"><span>Ciudad</span>Variable (la ciudad la elige el país anfitrión)</div>
                 <div class="dato"><span>Superficie:</span>Variable</div>
                 <div class="dato"><span>Puntos ATP</span>No reparte puntos</div>
                 <div class="ganador"><span>Último país ganador</span>Italia</div>
@@ -243,7 +266,7 @@ import atpFinals from '../assets/img/torneos/atp_final.jpg';
 
         <article class="torneo-card">
             <div class="imagen-torneo">
-                <img src={atpFinals.src} alt="Nitto ATP Finals">
+                <img src="/img/torneos/atp_final.jpg" alt="Nitto ATP Finals">
                 <span class="categoria">Copa de maestros</span>
             </div>
             <div class="contenido-torneo">
@@ -255,5 +278,7 @@ import atpFinals from '../assets/img/torneos/atp_final.jpg';
                 <div class="ganador"><span>Último ganador</span>Carlos Alcaraz </div>
             </div>
         </article>
+        </div>
     </div>
 </section>
+<script src="../js/script.js"></script>

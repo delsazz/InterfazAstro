@@ -2,6 +2,7 @@
     --verde: #123d2b;
     --verde-claro: #1d6845;
     --verde-oscuro: #09271b;
+    --verde-tarjeta: #e6f0e5;
     --amarillo: #d7f344;
     --blanco: #ffffff;
     --fondo: #f3f5ef;
@@ -24,6 +25,55 @@ body {
     background: var(--fondo);
     color: #202820;
     line-height: 1.6;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 14px max(25px, calc((100% - 1250px) / 2));
+    background: var(--verde);
+    box-shadow: var(--sombra);
+}
+
+.logo {
+    color: var(--blanco);
+    font-size: 20px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    list-style: none;
+}
+
+.nav-links a {
+    display: block;
+    padding: 8px 12px;
+    border-radius: 8px;
+    color: var(--blanco);
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+.nav-links a:hover {
+    background: var(--amarillo);
+    color: var(--verde-oscuro);
+    transform: translateY(-2px);
+}
+
+.nav-links a:focus-visible,
+.logo:focus-visible {
+    outline: 3px solid var(--amarillo);
+    outline-offset: 3px;
 }
 
 #container {
@@ -49,18 +99,18 @@ main {
     z-index: 1;
     max-width: 1250px;
     margin: auto;
-    padding: 45px 25px 80px;
+    padding: 24px 20px 36px;
 }
 
 section {
     width: 100%;
-    margin-bottom: 60px;
+    margin-bottom: 30px;
 }
 
 .titulo-seccion {
     text-align: center;
-    margin-bottom: 45px;
-    padding: 35px 20px;
+    margin-bottom: 18px;
+    padding: 14px 18px;
     background: var(--verde);
     color: var(--blanco);
     border-radius: 18px;
@@ -82,11 +132,11 @@ section {
 
 .titulo-seccion h1,
 .titulo-seccion h2 {
-    font-size: clamp(26px, 4vw, 38px);
+    font-size: clamp(22px, 3vw, 30px);
     font-weight: 900;
     text-transform: uppercase;
     letter-spacing: 1px;
-    margin-bottom: 10px;
+    margin-bottom: 6px;
 }
 
 .titulo-seccion h1::after,
@@ -97,23 +147,63 @@ section {
     height: 5px;
     background: var(--amarillo);
     border-radius: 10px;
-    margin: 12px auto;
+    margin: 7px auto;
 }
 
 .titulo-seccion p {
     color: #dce8df;
-    font-size: 15px;
+    font-size: 13px;
 }
 
 #hero {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.home-card {
     display: flex;
-    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    padding: 16px;
+    background: var(--verde-tarjeta);
+    border-top: 4px solid var(--amarillo);
+    border-radius: 14px;
+    box-shadow: var(--sombra);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.home-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 32px rgba(18, 61, 43, 0.18);
+}
+
+.home-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: contain;
+    background: var(--fondo);
+    border-radius: 10px;
+}
+
+.home-card h1,
+.home-card h2 {
+    color: var(--verde);
+    font-size: 20px;
+    line-height: 1.2;
+}
+
+.home-card p {
+    color: #525d55;
+    font-size: 13px;
+    line-height: 1.5;
 }
 
 .card-content {
     width: 100%;
-    background: var(--blanco);
-    padding: 35px;
+    max-width: 900px;
+    background: var(--verde-tarjeta);
+    padding: 20px;
     border-radius: 20px;
     box-shadow: var(--sombra);
     border-top: 6px solid var(--amarillo);
@@ -128,7 +218,8 @@ section {
 .card-content img {
     width: 100%;
     height: 350px;
-    object-fit: cover;
+    object-fit: contain;
+    background: var(--fondo);
     border-radius: 14px;
     margin-bottom: 25px;
     transition: transform 0.4s ease;
@@ -167,13 +258,13 @@ section {
 
 .grid-tenistas {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
 }
 
 .tenista-card {
-    background: var(--blanco);
-    border-radius: 17px;
+    background: var(--verde-tarjeta);
+    border-radius: 12px;
     overflow: hidden;
     box-shadow: var(--sombra);
     border-bottom: 5px solid var(--verde);
@@ -181,46 +272,43 @@ section {
 }
 
 .tenista-card:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 18px 35px rgba(18, 61, 43, 0.20);
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(18, 61, 43, 0.20);
     border-bottom-color: var(--amarillo);
 }
 
 .imagen-tenista {
-    height: 260px;
+    height: 90px;
     overflow: hidden;
-    background: var(--verde);
+    background: var(--fondo);
 }
 
 .imagen-tenista img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
-    transition: transform 0.5s ease;
-}
-
-.tenista-card:hover .imagen-tenista img {
-    transform: scale(1.08);
+    object-fit: contain;
 }
 
 .contenido-tenista {
-    padding: 22px;
+    padding: 9px 11px;
 }
 
 .contenido-tenista h2 {
     color: var(--verde);
-    font-size: 20px;
+    font-size: 14px;
     font-weight: 800;
-    margin-bottom: 15px;
+    line-height: 1.2;
+    margin-bottom: 5px;
 }
 
 .dato {
     display: flex;
     justify-content: space-between;
-    gap: 10px;
-    padding: 9px 0;
+    gap: 5px;
+    padding: 3px 0;
     border-bottom: 1px solid #e8ede7;
-    font-size: 13px;
+    font-size: 10px;
+    line-height: 1.25;
     color: var(--gris);
 }
 
@@ -231,23 +319,64 @@ section {
 
 .titulo-categoria {
     color: var(--verde);
-    font-size: 25px;
+    font-size: 20px;
     font-weight: 900;
-    margin: 45px 0 22px;
-    padding-left: 15px;
-    border-left: 6px solid var(--amarillo);
+    margin: 14px 0 8px;
+    padding-left: 10px;
+    border-left: 4px solid var(--amarillo);
     text-transform: uppercase;
+}
+
+.descripcion-categoria-torneo {
+    display: grid;
+    grid-template-columns: minmax(180px, 260px) minmax(0, 1fr);
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 12px;
+    padding: 12px;
+    background: var(--verde-tarjeta);
+    border-left: 5px solid var(--amarillo);
+    border-radius: 14px;
+    box-shadow: var(--sombra);
+}
+
+.descripcion-categoria-torneo img {
+    display: block;
+    width: 100%;
+    height: 170px;
+    object-fit: contain;
+    border-radius: 9px;
+}
+
+.etiqueta-categoria-torneo {
+    color: var(--verde-claro);
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.descripcion-categoria-torneo h2 {
+    margin: 4px 0 7px;
+    color: var(--verde);
+    font-size: 24px;
+}
+
+.descripcion-categoria-torneo p {
+    color: var(--gris);
+    font-size: 14px;
+    line-height: 1.6;
 }
 
 .grid-torneos {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
 }
 
 .torneo-card {
-    background: var(--blanco);
-    border-radius: 17px;
+    background: var(--verde-tarjeta);
+    border-radius: 12px;
     overflow: hidden;
     box-shadow: var(--sombra);
     transition: transform 0.35s ease, box-shadow 0.35s ease;
@@ -255,67 +384,81 @@ section {
 }
 
 .torneo-card:hover {
-    transform: translateY(-9px);
-    box-shadow: 0 18px 35px rgba(18, 61, 43, 0.20);
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(18, 61, 43, 0.20);
     border-bottom-color: var(--amarillo);
 }
 
 .imagen-torneo {
-    height: 210px;
+    height: 90px;
     position: relative;
     overflow: hidden;
-    background: var(--verde);
+    background: var(--fondo);
 }
 
 .imagen-torneo img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
-    transition: transform 0.5s ease;
+    object-fit: contain;
 }
 
-.torneo-card:hover .imagen-torneo img {
-    transform: scale(1.08);
+.grupo-torneos[data-tipo-torneo="grand-slam"] .imagen-torneo {
+    height: auto;
+    background: transparent;
+}
+
+.grupo-torneos[data-tipo-torneo="grand-slam"] .imagen-torneo img {
+    display: block;
+    height: auto;
+}
+
+.grupo-torneos[data-tipo-torneo="grand-slam"] .imagen-torneo img[src="/img/torneos/wimbledon.jpg"] {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: 120px;
+    margin-inline: auto;
 }
 
 .categoria {
     position: absolute;
-    bottom: 12px;
-    left: 12px;
+    bottom: 6px;
+    left: 6px;
     background: var(--amarillo);
     color: var(--verde-oscuro);
-    padding: 7px 12px;
+    padding: 4px 7px;
     border-radius: 20px;
-    font-size: 11px;
+    font-size: 9px;
     font-weight: 900;
     text-transform: uppercase;
 }
 
 .contenido-torneo {
-    padding: 22px;
+    padding: 9px 11px;
 }
 
 .contenido-torneo h2 {
     color: var(--verde);
-    font-size: 19px;
+    font-size: 13px;
     font-weight: 900;
-    margin-bottom: 14px;
+    line-height: 1.2;
+    margin-bottom: 5px;
 }
 
 .ganador {
     background: #edf4e9;
     color: var(--verde);
-    padding: 12px;
-    border-radius: 9px;
-    margin-top: 15px;
-    font-size: 13px;
+    padding: 6px;
+    border-radius: 7px;
+    margin-top: 6px;
+    font-size: 10px;
     font-weight: 700;
 }
 
 .ganador span {
     display: block;
     color: var(--verde-claro);
-    font-size: 11px;
+    font-size: 9px;
     text-transform: uppercase;
     margin-bottom: 4px;
 }
@@ -323,13 +466,15 @@ section {
 .contenedor-formulario {
     display: grid;
     grid-template-columns: 0.9fr 1.1fr;
-    gap: 30px;
+    gap: 16px;
     align-items: start;
+    max-width: 1100px;
+    margin: 0 auto;
 }
 
 .torneo-info-card,
 .formulario-card {
-    background: var(--blanco);
+    background: var(--verde-tarjeta);
     border-radius: 18px;
     overflow: hidden;
     box-shadow: var(--sombra);
@@ -344,43 +489,44 @@ section {
 .torneo-info-card > img {
     display: block;
     width: 100%;
-    height: 260px;
-    object-fit: cover;
+    height: 145px;
+    object-fit: contain;
+    background: var(--fondo);
 }
 
 .formulario-card {
-    padding: 30px;
-    border-top: 6px solid var(--amarillo);
+    padding: 18px;
+    border-top: 4px solid var(--amarillo);
 }
 
 .formulario-card h3,
 .torneo-info-card h3 {
     color: var(--verde);
-    font-size: 22px;
+    font-size: 18px;
     font-weight: 900;
-    margin-bottom: 20px;
+    margin-bottom: 10px;
 }
 
 .torneo-info-card .contenido-torneo {
-    padding: 25px;
+    padding: 14px;
 }
 
 .torneo-info-card p {
-    margin-bottom: 13px;
+    margin-bottom: 7px;
     color: #59645b;
-    font-size: 14px;
+    font-size: 12px;
 }
 
 .torneo-info-card p:last-child {
     background: #edf4e9;
-    padding: 12px;
+    padding: 8px;
     border-radius: 8px;
     color: var(--verde);
     font-weight: 600;
 }
 
 .campo-formulario {
-    margin-bottom: 20px;
+    margin-bottom: 10px;
 }
 
 .campo-formulario label {
@@ -388,16 +534,16 @@ section {
     color: var(--verde);
     font-size: 13px;
     font-weight: 800;
-    margin-bottom: 8px;
+    margin-bottom: 4px;
 }
 
 .campo-formulario input {
     width: 100%;
-    padding: 13px 15px;
+    padding: 9px 11px;
     border: 2px solid #e1e8df;
     border-radius: 9px;
     font-family: inherit;
-    font-size: 13px;
+    font-size: 12px;
     outline: none;
     transition: border 0.3s ease, box-shadow 0.3s ease;
 }
@@ -409,6 +555,45 @@ section {
 
 .campo-formulario input::placeholder {
     color: #a4ada5;
+}
+
+.filtro-torneos {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: fit-content;
+    margin: 0 auto 10px;
+    padding: 8px 12px;
+    background: var(--verde-tarjeta);
+    border-radius: 10px;
+    box-shadow: var(--sombra);
+}
+
+.filtro-torneos label {
+    color: var(--verde);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.filtro-torneos select {
+    padding: 7px 10px;
+    border: 1px solid #c8d8c8;
+    border-radius: 7px;
+    background: var(--blanco);
+    color: var(--verde-oscuro);
+    font: inherit;
+    font-size: 12px;
+}
+
+.mensaje-filtro {
+    margin: 0 0 10px;
+    color: var(--gris);
+    font-size: 12px;
+    text-align: center;
+}
+
+.grupo-torneos[hidden] {
+    display: none;
 }
 
 .boton-inscripcion {
@@ -446,33 +631,56 @@ a,
     color: var(--verde-oscuro);
 }
 
-@media (max-width: 950px) {
+@media (max-width: 1100px) {
 
     .grid-tenistas,
     .grid-torneos {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 760px) {
+
+    .grid-tenistas,
+    .grid-torneos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .contenedor-formulario {
+        grid-template-columns: 1fr;
+    }
+
+    #hero {
         grid-template-columns: 1fr;
     }
 }
 
 @media (max-width: 600px) {
 
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+        padding: 14px 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
     main {
         padding: 25px 15px 50px;
     }
 
     .titulo-seccion {
-        padding: 28px 15px;
-        margin-bottom: 30px;
+        padding: 12px;
+        margin-bottom: 14px;
     }
 
     .grid-tenistas,
     .grid-torneos {
         grid-template-columns: 1fr;
-        gap: 20px;
+        gap: 12px;
     }
 
     .card-content {
@@ -484,15 +692,28 @@ a,
     }
 
     .imagen-tenista {
-        height: 280px;
+        height: 130px;
     }
 
     .imagen-torneo {
-        height: 220px;
+        height: 115px;
+    }
+
+    .descripcion-categoria-torneo {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .descripcion-categoria-torneo img {
+        height: 140px;
+    }
+
+    .descripcion-categoria-torneo h2 {
+        font-size: 20px;
     }
 
     .formulario-card {
-        padding: 22px;
+        padding: 16px;
     }
 
     .titulo-categoria {
@@ -510,4 +731,3 @@ a,
         animation-duration: 0.01ms !important;
     }
 }
-
