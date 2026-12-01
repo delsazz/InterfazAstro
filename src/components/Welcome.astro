@@ -1,24 +1,42 @@
-	<div id="container">
-	    <span id="inicio"></span>
-	    <img id="background" src="/img/background.svg" alt="" fetchPriority="high" />
-	    <main>
-	        <section id="hero" aria-label="Información sobre el tenis">
-	            <article class="home-card">
-					<img src="/img/tenis.jpg" alt="Pista de tenis">
-	                <h1>El tenis</h1>
-	                <p>Deporte individual o por parejas que se juega con raquetas y una pelota.</p>
-	            </article>
-	            <article class="home-card">
-					<img src="/img/tenis.jpg" alt="Pista de tenis">
-	                <h2>Objetivo del juego</h2>
-	                <p>Golpear la pelota por encima de la red y conseguir que bote en el campo rival sin que el oponente pueda devolverla.</p>
-	                <p>Los partidos se deciden por sets, que se ganan acumulando juegos.</p>
-	            </article>
-	            <article class="home-card">
-					<img src="/img/tenis.jpg" alt="Pista de tenis">
-	                <h2>Orígenes</h2>
-	                <p>El tenis surgió a partir del juego francés medieval <em>jeu de paume</em>. Su versión moderna nació en Inglaterra durante el siglo XIX y se extendió por todo el mundo.</p>
-	            </article>
-	        </section>
-	    </main>
+<div id="container">
+    <span id="inicio"></span>
+    <img id="background" src="/img/background.svg" alt="" fetchpriority="high">
+    <main>
+        <section class="bienvenida">
+            <span class="subtitulo-bienvenida">WORLD TENIS</span>
+            <h1>Información sobre el tenis</h1>
+            <p>Conoce las reglas, la historia, los diez mejores jugadores y principales torneos del tenis.</p>
+            <a href="#hero" class="boton-bienvenida">Ver más sobre el tenis</a>
+        </section>
+
+        <section id="hero" aria-label="Información sobre el tenis">
+            <article class="home-card">
+                <img src="/img/tenis.jpg" alt="Tenis">
+                <div class="home-card-contenido">
+                    <span class="numero-card">01</span>
+                    <h2>Definición</h2>
+                    <p>El tenis es un deporte que se practica individual o por parejas. Los jugadores usan raquetas para golpear una pelota al campo del rival por encima de la red y sin que se vaya fuer para ganar al rival buscando su fallo.</p>
+                </div>
+            </article>
+
+            <article class="home-card">
+                <img src="/img/partido.jpg" alt="Partido de tenis ">
+                <div class="home-card-contenido">
+                    <span class="numero-card">02</span>
+                    <h2>Objetivo del juego</h2>
+                    <p>El objetivo es golpear la pelota por encima de la red  y que bote dentro del campo rival para que el oponente no pueda devolverla correctamente.</p>
+                    <p>Los partidos se dividen en sets y estos, a su vez, en juegos. Para ganar un set hay que ganar 6 juegos (o 7 en caso de tiebreak o 7-5)y sets necesarios según el formato del encuentro.</p>
+                </div>
+            </article>
+
+            <article class="home-card">
+                <img src="/img/origenes.jpg" alt="Origen del tenis">
+                <div class="home-card-contenido">
+                    <span class="numero-card">03</span>
+                    <h2>Orígenes</h2>
+                    <p>El tenis tiene su origen en el juego francés medieval <em>jeu de paume</em>. El tenis moderno se creó en Inglaterra durante el siglo XIX y ahora es uno de los deportes más practicados del mundo.</p>
+                </div>
+            </article>
+        </section>
+    </main>
 </div>

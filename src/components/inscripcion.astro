@@ -1,54 +1,70 @@
 <section id="formulario">
     <div class="titulo-seccion">
         <h2>Inscripción al torneo</h2>
-        <p>Rellena el formulario para participar en nuestro torneo de tenis.</p>
+        <p>Completa el formulario con tus datos y reserva tu plaza para participar en el torneo.</p>
     </div>
 
     <div class="contenedor-formulario">
-        <article class="torneo-info-card">
-            <img src="/img/torneo.jpg" alt="Torneo de tenis" class="imagen-torneo">
-            <div class="contenido-torneo">
-                <h3>Open Tennis Championship</h3>
-                <p>Apúntate al torneo de tenis y compite contra otros jugadores.</p>
-                <p>Deporte: Tenis</p>
-                <p>Modalidad: Individual masculino</p>
-                <p>Superficie: Tierra batida</p>
-                <p>Precio de inscripción: Gratis</p>
-                <p>Plazas: 64</p>
-                <p>Rellena el formulario con tus datos para participar en el torneo</p>
-            </div>
-        </article>
-
         <article class="formulario-card">
-            <h3>Formulario de inscripción</h3>
-            <form action="#" method="POST">
+            <img src="/img/torneo.jpg" alt="Torneo" class="imagen-torneo">
 
-                <div class="campo-formulario">
-                    <label for="nombre">Nombre:</label>
-                    <input type="text" id="nombre" name="nombre" placeholder="Introduce tu nombre" required>
+            <div class="contenido-torneo">
+                <span class="etiqueta-inscripcion">Próximo torneo</span>
+                <h3>Open Tennis Championship</h3>
+                <p class="descripcion-inscripcion">Participa en una jornada de tenis y compite contra otros jugadores por ver quien es el ganador.</p>
+
+                <div class="resumen-torneo">
+                    <div class="resumen-dato">
+                        <span>Precio</span>
+                        <strong>Gratis</strong>
+                    </div>
+
+                    <div class="resumen-dato">
+                        <span>Plazas disponibles</span>
+                        <strong>64</strong>
+                    </div>
                 </div>
 
-                <div class="campo-formulario">
-                    <label for="apellidos">Apellidos:</label>
-                    <input type="text" id="apellidos" name="apellidos" placeholder="Introduce tus apellidos" required>
+                <div class="datos-evento">
+                    <span class="badge-evento"><strong>Deporte:</strong> Tenis</span>
+                    <span class="badge-evento"><strong>Modalidad:</strong> Individual masculino</span>
+                    <span class="badge-evento"><strong>Superficie:</strong> Tierra batida</span>
                 </div>
+            </div>
 
-                <div class="campo-formulario">
-                    <label for="fechaNacimiento">Fecha de nacimiento:</label>
-                    <input  type="date" id="fechaNacimiento" name="fechaNacimiento" required>
-                </div>
+            <div class="contenido-formulario">
+                <span class="etiqueta-inscripcion">Formulario de registro</span>
+                <h3>Datos del participante</h3>
+                <p class="texto-formulario">Introduce tus datos personales para solicitar tu inscripción y reservar tu plaza en el torneo.</p>
 
-                <div class="campo-formulario">
-                    <label for="telefono">Teléfono:</label>
-                    <input type="tel" id="telefono" name="telefono" placeholder="Introduce tu teléfono" required >
-                </div>
+                <form action="#" method="POST">
+                    <div class="campo-formulario">
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Introduce tu nombre" autocomplete="given-name" required>
+                    </div>
 
-                <div class="campo-formulario">
-                    <label for="correo">Correo electrónico:</label>
-                    <input type="email" id="correo" name="correo" placeholder="Introduce tu correo electrónico" required >
-                </div>
-                <button type="submit" class="boton-inscripcion">Apuntarme al torneo</button>
-            </form>
+                    <div class="campo-formulario">
+                        <label for="apellidos">Apellidos:</label>
+                        <input type="text" id="apellidos" name="apellidos" placeholder="Introduce tus apellidos" autocomplete="family-name" required>
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="fechaNacimiento">Fecha de nacimiento:</label>
+                        <input type="date" id="fechaNacimiento" name="fechaNacimiento" required>
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="telefono">Teléfono:</label>
+                        <input type="tel" id="telefono" name="telefono" placeholder="Introduce tu teléfono" autocomplete="tel" required>
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="correo">Correo electrónico:</label>
+                        <input type="email" id="correo" name="correo" placeholder="Introduce tu correo electrónico" autocomplete="email" required>
+                    </div>
+                    <button type="submit" class="boton-inscripcion">Inscribirme</button>
+                </form>
+            </div>
         </article>
     </div>
 </section>
