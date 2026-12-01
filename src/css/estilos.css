@@ -1315,3 +1315,12 @@ section {
     color: #99551c;
     border: 1px solid #f0d2a9;
 }
+
+.tenista-card .imagen-tenista {
+    display: block;
+    width: 100%;
+    height: 295px;
+    object-fit: contain;
+    object-position: center;
+    background-color: #e8eee8;
+}
