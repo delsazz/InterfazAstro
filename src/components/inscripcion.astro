@@ -1,3 +1,7 @@
+---
+import torneo from '../assets/img/tenis.jpg';
+---
+
 <section id="formulario">
     <div class="titulo-seccion">
         <h2>Inscripción al torneo</h2>
@@ -6,7 +10,7 @@
 
     <div class="contenedor-formulario">
         <article class="torneo-info-card">
-            <img src="/img/torneos/torneo-tenis.jpg" alt="Torneo de tenis" class="imagen-torneo">
+            <img src={torneo.src} alt="Torneo de tenis" class="imagen-torneo">
             <div class="contenido-torneo">
                 <h3>Open Tennis Championship</h3>
                 <p>Apúntate al torneo de tenis y compite contra otros jugadores.</p>
@@ -47,8 +51,7 @@
                     <label for="correo">Correo electrónico:</label>
                     <input type="email" id="correo" name="correo" placeholder="Introduce tu correo electrónico" required >
                 </div>
-
-                <button type="submit" class="boton-inscripcion">Apuntarme ak torneo</button>
+                <button type="submit" class="boton-inscripcion">Apuntarme al torneo</button>
             </form>
         </article>
     </div>

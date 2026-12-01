@@ -1,19 +1,21 @@
 ---
 import background from '../assets/background.svg';
+import tennis from '../assets/img/tenis.jpg';
 import '../css/estilos.css';
 ---
 
 <div id="container">
+	<span id="inicio"></span>
 	<img id="background" src={background.src} alt="" fetchpriority="high" />
 	<main>
 		<section id="hero">
 			<div class="card-content">
-				<img src="src/assets/img/tenis.jpg" alt="Tenis">
+				<img src={tennis.src} alt="Tenis">
                 <h2>El tenis</h2>
                 <p>El tenis es un deporte que se juega entre dos jugadores (individual) o entre dos parejas (dobles), utilizando raquetas y una pelota.</p>
                 <hr />
                 <h3>Objetivo del juego</h3>
-                <p>El objetivo del tenis es golpear la pelota por encima de una red hacia el campo del rival para ganar al rival y que no pueda devoverla
+                <p>El objetivo del tenis es golpear la pelota por encima de una red hacia el campo del rival para ganar al rival y que no pueda devolverla.
 					Para ganar se deben conseguir puntos, juegos y sets.
 					Para ganar un set hay que ganar 6 juegos (o 7).
 					Para ganar un partido hay que ganar 2 o 3 sets dependiendo del tipo de si el torneo es Grand Slam o no.
